@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+  background-color: #088ed1;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  display: flex;
+}
+
+.countingbox {
+  background-color: #86e2e2;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  height: 500px;
+  margin-top: 100px;
+  display: flex;
+}
+
+.inside {
+  color: #fff;
+  border: solid;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  width: 350px;
+  height: 250px;
+  display: flex;
+}
+
+button {
+  cursor: pointer;
+  background-color: #2bc0e2;
+  border: solid;
+}
+
+button:hover {
+  background-color: #b1e8e8;
+}
+
+.but {
+  justify-content: center;
+  height: 100px;
+}
+/*# sourceMappingURL=counter.3a01df49.css.map */

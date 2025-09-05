@@ -1,0 +1,39 @@
+* {
+  background-color: rgb(8, 142, 209);
+  box-sizing: border-box;
+  margin: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.countingbox {
+  display: flex;
+  background-color: rgb(134, 226, 226);
+  height: 500px;
+  width: 500px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+.inside {
+  justify-content: center;
+  align-items: center;
+  color: white;
+  height: 250px;
+  width: 350px;
+  border: solid;
+  border-radius: 20px;
+  display: flex;
+}
+button {
+  background-color: rgb(43, 192, 226);
+  border: solid;
+  cursor: pointer;
+}
+button:hover {
+  background-color: rgb(177, 232, 232);
+}
+.but {
+  justify-content: center;
+  height: 100px;
+}
